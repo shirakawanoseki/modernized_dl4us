@@ -1,0 +1,42 @@
+# --- Atari/Gym（atari-py は不要） ---
+ale-py
+gymnasium[atari]==1.2.0
+autorom
+
+# --- 科学計算スタック（Py3.13 / NumPy 2 系） ---
+numpy>=2.1,<3
+scipy>=1.16.1          # NumPy 2.x対応
+pandas>=2.3            # NumPy 2 対応版
+matplotlib>=3.9
+scikit-learn>=1.5
+scikit-image>=0.23
+h5py>=3.10
+pywavelets>=1.6
+networkx>=3.2
+opencv-python>=4.9
+pillow>=10.3
+
+# --- TensorFlow（GPU ランタイム同梱ホイール利用） ---
+tensorflow[and-cuda]>=2.20
+# ※ tensorboard は TF に同梱。Keras は tf.keras を使うので別パッケージ指定は不要。
+
+# --- ユーティリティ/基盤 ---
+requests>=2.32
+urllib3>=2.2
+tqdm>=4.66
+tabulate>=0.9
+python-dateutil>=2.9
+pytz>=2024.1
+PyYAML>=6.0
+jinja2>=3.1
+markupsafe>=2.1
+bleach>=6.1
+html5lib>=1.1
+protobuf>=4.25        # TFと相性の良い範囲
+
+# --- Jupyter（使うなら最新系に） ---
+ipython>=8.25
+ipykernel>=6.29
+notebook>=7
+jupyterlab>=4
+
